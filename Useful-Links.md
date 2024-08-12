@@ -8,7 +8,7 @@
 - [x] [CISCO Talos](https://talosintelligence.com/reputation_center) - Centro de reputação de IPs e Domínios para detecção de ameaças em tempo real.
 - [x] [WHOIS](https://registro.br/tecnologia/ferramentas/whois/) - Ferramenta de consulta sobre domínios com a terminação `.br`.
 
-## 2. Data Leak Search
+## 2. Data Leak Search aaaaaaaaaaaaaaaaaa
 
 > :beginner: Consultas de dados vazados em várias plataformas na internet.
 
@@ -45,6 +45,7 @@
 - [x] [Virus Total | URL](https://www.virustotal.com/gui/home/url) - Serviço de análise de ameaças em URLs suspeitas.
 - [x] [Virus Total | Files](https://www.virustotal.com/gui/home/upload) -  Serviço de análise de ameaças em arquivos suspeitos.
 - [x] [Virus Total | Search](https://www.virustotal.com/gui/home/search) - Serviço de busca de IPS, Hashes, domínios, entre outros.
+- [x] [isitPhishing](https://isitphishing.org/) - Serviço de análise de URLs para verificação de Phishing.
 
 ## 6. Cyberthreats Live Attacks
 
