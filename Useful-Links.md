@@ -126,6 +126,15 @@
 - [x] [Linux Foundation](https://training.linuxfoundation.org/resources/?_sft_topic_area=cybersecurity&_sft_content_type=free-course) - Catálogo de certificações gratuitas da Linux Foundation.
 - [x] [Udemy](https://www.udemy.com/courses/it-and-software/network-and-security/?price=price-free&sort=popularity) - Página já com o filtro de preço "Gratuito" para os cursos de cibersegurança.
 
+Here is a simple footnote[^1].
+
+A footnote can also have multiple lines[^2].
+
+[^1]: My reference.
+[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
+  This is a second line.
+
+
 ## 13. Outros
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
