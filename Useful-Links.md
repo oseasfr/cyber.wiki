@@ -2,36 +2,6 @@
 > [!TIP]
 > Seguem abaixo algumas URLs por categoria, que auxiliam nas atividades da área da **Segurança da Informação**.
 
-Here is a simple flow chart:
-
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "id": 1,
-      "properties": {
-        "ID": 0
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-              [-90,35],
-              [-90,30],
-              [-85,30],
-              [-85,35],
-              [-90,35]
-          ]
-        ]
-      }
-    }
-  ]
-}
-```
-
-
 ## 1. Search Internet Services
 
 > :beginner: Consultas de dados relacionados aos serviços, suas reputações e abusos.
