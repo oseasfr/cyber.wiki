@@ -130,8 +130,7 @@
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
-Este é um link para o GitHub que abrirá em uma nova aba: [GitHub](https://github.com "Plataforma de desenvolvimento colaborativo" target="_blank")
-
+<a href="https://www.google.com" target="_blank">
 
 - [x] [IBRASPD](https://www.ibraspd.org/incidentes) - Timeline de Incidentes Relevantes 2024 (Mundo)
 - [x] [Cert.br](https://cert.br) - CSIRT Nacional que presta serviços na área de gestão de incidentes pra os utilizadores da rede do NIC.br.
