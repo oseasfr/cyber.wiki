@@ -1,3 +1,7 @@
+
+> [!IMPORTANT]
+> Página dedicada à listagem de URLs que facilitam as atividades de rotina da área de cybersegurança.
+
 ## 1. Search Internet Services
 
 > :beginner: Consultas de dados relacionados aos serviços, suas reputações e abusos.
@@ -125,15 +129,6 @@
 - [x] [Cisco Networking Academy](https://skillsforall.com/catalog?category=course&subject+areas=cybersecurity) - Listagem de cursos gratuitos da Cisco na área de segurança.
 - [x] [Linux Foundation](https://training.linuxfoundation.org/resources/?_sft_topic_area=cybersecurity&_sft_content_type=free-course) - Catálogo de certificações gratuitas da Linux Foundation.
 - [x] [Udemy](https://www.udemy.com/courses/it-and-software/network-and-security/?price=price-free&sort=popularity) - Página já com o filtro de preço "Gratuito" para os cursos de cibersegurança.
-
-Here is a simple footnote[^1].
-
-A footnote can also have multiple lines[^2].
-
-[^1]: My reference.
-[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
-  This is a second line.
-
 
 ## 13. Outros
 
