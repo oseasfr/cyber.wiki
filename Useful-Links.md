@@ -1,5 +1,5 @@
 
-> [!IMPORTANT]
+> [!TIP]
 > Página dedicada à listagem de URLs que facilitam as atividades de rotina da área de cybersegurança.
 
 ## 1. Search Internet Services
@@ -12,7 +12,7 @@
 - [x] [CISCO Talos](https://talosintelligence.com/reputation_center) - Centro de reputação de IPs e Domínios para detecção de ameaças em tempo real.
 - [x] [WHOIS](https://registro.br/tecnologia/ferramentas/whois/) - Ferramenta de consulta sobre domínios com a terminação `.br`.
 
-## 2. Data Leak Search aaaaaaaaaaaaaaaaaa
+## 2. Data Leak Search
 
 > :beginner: Consultas de dados vazados em várias plataformas na internet.
 
