@@ -1,6 +1,6 @@
 
 > [!TIP]
-> Abaixo seguem URLs que facilitam em algumas atividades da área da **Segurança da Informação**.
+> Seguem abaixo algumas URLs por categoria, que auxiliam nas atividades da área da **Segurança da Informação**.
 
 ## 1. Search Internet Services
 
