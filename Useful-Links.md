@@ -1,6 +1,6 @@
 
 > [!TIP]
-> Página dedicada à listagem de URLs que facilitam as atividades de rotina da área de cybersegurança.
+> Abaixo seguem URLs que facilitam em algumas atividades da área de cybersegurança.
 
 ## 1. Search Internet Services
 
