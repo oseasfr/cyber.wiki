@@ -130,7 +130,7 @@
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
-<a href="https://www.google.com" target="_blank">
+Este link abrirá em uma nova aba: <a href="https://www.google.com" target="_blank">Google</a>
 
 - [x] [IBRASPD](https://www.ibraspd.org/incidentes) - Timeline de Incidentes Relevantes 2024 (Mundo)
 - [x] [Cert.br](https://cert.br) - CSIRT Nacional que presta serviços na área de gestão de incidentes pra os utilizadores da rede do NIC.br.
