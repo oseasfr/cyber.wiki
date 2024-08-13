@@ -2,6 +2,17 @@
 > [!TIP]
 > Seguem abaixo algumas URLs por categoria, que auxiliam nas atividades da área da **Segurança da Informação**.
 
+Here is a simple flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+
 ## 1. Search Internet Services
 
 > :beginner: Consultas de dados relacionados aos serviços, suas reputações e abusos.
