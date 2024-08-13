@@ -131,6 +131,7 @@
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
 <a href="https://www.bing.com" target="_blank">Visite o Bing</a>
+[Texto do link](https://www.exemplo.com "Título opcional" target="_blank")
 
 
 
