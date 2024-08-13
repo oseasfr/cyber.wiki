@@ -130,7 +130,7 @@
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
-- [x] [IBRASPD](https://www.ibraspd.org/incidentes){target"_blank"} - Timeline de Incidentes Relevantes 2024 (Mundo)
+- [x] [IBRASPD](https://www.ibraspd.org/incidentes){:target="_blank"} - Timeline de Incidentes Relevantes 2024 (Mundo)
 - [x] [Cert.br](https://cert.br) - CSIRT Nacional que presta serviços na área de gestão de incidentes pra os utilizadores da rede do NIC.br.
 - [x] [Cartilha de Segurança para Internet](https://cartilha.cert.br/) - Cartilha com as melhores práticas de Segurança do Cert.br.
 - [x] [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) - Roteiro de certificações de Segurança da Informação.
