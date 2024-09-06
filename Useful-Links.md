@@ -7,7 +7,6 @@
 > :beginner: Consultas de dados relacionados aos serviços, suas reputações e abusos.
 
 - [x] [Hurricane Eletric](https://bgp.he.net/) - Site que oferece análise e visualização de dados de roteamento da internet.
-- [x] []()
 - [x] [Abuseipdb](https://www.abuseipdb.com/) - Repositório de abusos relatados por administradores de sistemas para IPs, Domínios e sub-redes.
 - [x] [MXToolbox](https://mxtoolbox.com/) - Ferramenta on-line com utilitários relacionados a registros DNS e configurações de servidores de e-mail.
 - [x] [CISCO Talos](https://talosintelligence.com/reputation_center) - Centro de reputação de IPs e Domínios para detecção de ameaças em tempo real.
