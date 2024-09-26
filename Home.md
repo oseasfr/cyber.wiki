@@ -22,19 +22,19 @@
 
 ###
 
-<h3 align="left">Por aqui alguns conteúdos da área de Cybersecurity e afins!</h3>
+<h3 align="center">Por aqui alguns conteúdos da área de Cybersecurity e afins!</h3>
 
 ###
 
-<p align="left">Me chamo Oséas Rosa<br><br>- 📚 Cursando MBA em Segurança da Informação na Descomplica<br>- ⚡ No me tempo livre curto a <br> família, amigos e toco violão.</p>
+<p align="center">Me chamo Oséas Rosa<br><br>- 📚 Cursando MBA em Segurança da Informação na Descomplica<br>- ⚡ No me tempo livre curto a <br> família, amigos e toco violão.</p>
 
 ###
 
-<h3 align="left">🛠 Language and tools</h3>
+<h3 align="center">🛠 Language and tools</h3>
 
 ###
 
-<div align="left">
+<div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" height="40" alt="markdown logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
@@ -44,10 +44,4 @@
 
 ###
 
-<h3 align="left"></h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=oseasfr&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+<h3 align="center"></h3>
