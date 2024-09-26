@@ -10,7 +10,8 @@
 - [x] [Abuseipdb](https://www.abuseipdb.com/) - Repositório de abusos relatados por administradores de sistemas para IPs, Domínios e sub-redes.
 - [x] [MXToolbox](https://mxtoolbox.com/) - Ferramenta on-line com utilitários relacionados a registros DNS e configurações de servidores de e-mail.
 - [x] [CISCO Talos](https://talosintelligence.com/reputation_center) - Centro de reputação de IPs e Domínios para detecção de ameaças em tempo real.
-- [x] [WHOIS](https://registro.br/tecnologia/ferramentas/whois/) - Ferramenta de consulta sobre domínios com a terminação `.br`.
+- [x] [WHOIS Registro.br](https://registro.br/tecnologia/ferramentas/whois/) - Ferramenta de consulta sobre domínios com a terminação `.br`.
+- [x] [WHOIS.com](https://www.whois.com/whois) - Ferramenta de consulta de informações sobre a propriedade de domínios na internet.
 
 ## 2. Data Leak Search
 
