@@ -1,7 +1,3 @@
-
-> [!TIP]
-> Seguem abaixo algumas URLs por categoria, que auxiliam nas atividades da área da **Segurança da Informação**.
-
 ## 1. Search Internet Services
 
 > :beginner: Consultas de dados relacionados aos serviços, suas reputações e abusos.
