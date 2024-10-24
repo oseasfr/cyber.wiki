@@ -134,6 +134,7 @@
 - [x] [No More Ransom](https://www.nomoreransom.org/pt/index.html) - Site que auxilia vítimas de ataques Ransomware.
 - [x] [IBRASPD](https://www.ibraspd.org/incidentes) - Timeline de Incidentes Relevantes 2024 (Mundo)
 - [x] [Cert.br](https://cert.br) - CSIRT Nacional que presta serviços na área de gestão de incidentes pra os utilizadores da rede do NIC.br.
+- [x] [Top Nic BR](https://top.nic.br/) - Checagem de utilização dos padrões técnicos modernos de Internet.
 - [x] [Cartilha de Segurança para Internet](https://cartilha.cert.br/) - Cartilha com as melhores práticas de Segurança do Cert.br.
 - [x] [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/) - Roteiro de certificações de Segurança da Informação.
 - [x] [Roadmap.sh](https://roadmap.sh/cyber-security) - Guia passo a passo para se tornar um especialista em segurança cibernética.
