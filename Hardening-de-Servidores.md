@@ -11,4 +11,6 @@ Descreverei algumas práticas de configuração desses servidores tais como:
 
 Isso tudo é pra proteção da integridade dos dados!
 
+## Security by Design
+
 [continua]
