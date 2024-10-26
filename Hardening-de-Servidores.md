@@ -1,6 +1,6 @@
 ## O que é Security Hardening
 
-A técnica de Security Hardening é a forma de reforçar a segurança dos servidores (Linux e Windows), na busca da minimização de vulnerabilidades e consequentemente a diminuição da superfície de ataque a nesses ambientes.
+A técnica de Security Hardening é a forma de reforçar a segurança dos servidores (Linux e Windows), na busca da minimização de vulnerabilidades e consequentemente a diminuição da superfície de ataque a esses ambientes.
 
 Descreverei algumas práticas de configuração desses servidores tais como:
 
