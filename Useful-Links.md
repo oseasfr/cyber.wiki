@@ -26,7 +26,7 @@
 
 > :beginner: Implementações de melhorias de segurança para a prevenção de ataques.
 
-- [x] [Passwords Generator](https://passwordsgenerator.net/pt/) - Excelente ferramenta de criação de senhas complexas e com dicas de memorização bem interessantes.
+- [x] [Passwords Generator](https://passwordsgenerator.net/pt/) - Ferramenta de criação de senhas complexas e com dicas de memorização bem interessantes.
 
 ## 4. Search Engine for the IOTs
 
