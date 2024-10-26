@@ -22,7 +22,13 @@
 - [x] [Secureito](https://www.secureito.com) - Verificação de vazamento de dados de contas de e-mail.
 - [x] [Scatteredsecrets](https://scatteredsecrets.com/) - Serviço de notificação de violação de senhas.
 
-## 3. Search Engine for the IOTs
+## 3. Security Hardening
+
+> :beginner: Implementações de melhorias de segurança para a prevenção de ataques.
+
+- [x] [Passwords Generator](https://passwordsgenerator.net/pt/) - Excelente ferramenta de criação de senhas complexas e com dicas de memorização bem interessantes.
+
+## 4. Search Engine for the IOTs
 
 > :beginner: Consultas de dispositivos conectados à Internet.
 
@@ -32,13 +38,13 @@
 - [x] [Hunter.how](https://hunter.how) - Ferramenta de busca para pesquisadores de segurança. 
 - [x] [Zoomeye](https://www.zoomeye.hk) - Ferramenta de mapeamento on-line de vulnerabilidade em dispositivos.
 
-## 4. Search Passwords Routers
+## 5. Search Passwords Routers
 
 > :beginner: Consultas de senhas padrões de Roteadores.
 
 - [x] [Router Passwords](https://www.routerpasswords.com) - Base da dados on-line das senhas padrões dos roteadores.
 
-## 5. Analyse suspicious web
+## 6. Analyse suspicious web
 
 > :beginner: Consultas para análise de ameaças diversas na internet.
 
@@ -48,7 +54,7 @@
 - [x] [Virus Total | Search](https://www.virustotal.com/gui/home/search) - Serviço de busca de IPS, Hashes, domínios, entre outros.
 - [x] [isitPhishing](https://isitphishing.org/) - Serviço de análise de URLs para verificação de Phishing.
 
-## 6. Cyberthreats Live Attacks
+## 7. Cyberthreats Live Attacks
 
 > :beginner: Exibição dos ataques em tempo real das ferramentas de segurança.
 
@@ -57,7 +63,7 @@
 - [x] [Cybermap Kaspersky](https://cybermap.kaspersky.com/) - Ataques em tempo real nos Antivírus da Kaspersky.
 - [x] [Treatmap Checkpoint](https://threatmap.checkpoint.com/) - Ataques em tempo real nos Firewalls da Checkpoint.
 
-## 7. Youtube Channels
+## 8. Youtube Channels
 
 > :beginner: Canais do Youtube com conteúdo voltado para Cybersecurity.
 
@@ -69,7 +75,7 @@
 - [x] [Bruno Fraga](https://www.youtube.com/@brunofragax) - Canal de um Hacker ético e criador de conteúdo.
 - [x] [Carlos Vieira Crowsec](https://www.youtube.com/@CarlosVieiraCrowSec) - Canal de uma Edtech em cybersecurity.
 
-## 8. Instagram Channels
+## 9. Instagram Channels
 
 > :beginner: Canais do Instagram com conteúdo voltado para Cybersecurity.
 
@@ -84,13 +90,13 @@
 - [x] [Rinconzeraa](https://www.instagram.com/rinconzeraa/) - Igor Rincon.
 - [x] [Internetsegurabr](https://www.instagram.com/internetsegurabr) - Internet Segura BR.
 
-## 9. Whatsapp Groups
+## 10. Whatsapp Groups
 
 > :beginner: Grupos do Whatsapp com conteúdo voltado para Cybersecurity.
 
 - [x] [Café com Cyber](https://chat.whatsapp.com/DV1aSKqXnzU9yzLle4WpQ3) - Postagens diversas sobre Cibersegurança.
 
-## 10. Cybersecurity News
+## 11. Cybersecurity News
 
 > :beginner: Notícias voltadas para Cybersecurity.
 
@@ -107,7 +113,7 @@
 - [x] [Securityweek](https://www.securityweek.com/) - Fonte de notícias sobre cibersegurança.
 - [x] [Welivesecurity](https://www.welivesecurity.com/pt/) - Notícias, opiniões e análises da comunidade de segurança da ESET.
 
-## 11. Blogs
+## 12. Blogs
 
 > :beginner: Postagens de conteúdo em Blogs voltados para Cybersecurity.
 
@@ -116,7 +122,7 @@
 - [x] [100Security](https://www.100security.com.br/) - Portal de artigos técnicos, vídeos e desafios com foco na conscientização sobre a segurança.
 - [x] [Daniel Donda](https://danieldonda.com/) - Site do especialista em cibersegurança Daniel Donda.
 
-## 12. Cursos e Certificações
+## 13. Cursos e Certificações
 
 > :beginner: Listagem de cursos e certificações gratuitas disponíveis para quem está começando agora na área.
 
@@ -127,7 +133,7 @@
 - [x] [Linux Foundation](https://training.linuxfoundation.org/resources/?_sft_topic_area=cybersecurity&_sft_content_type=free-course) - Catálogo de certificações gratuitas da Linux Foundation.
 - [x] [Udemy](https://www.udemy.com/courses/it-and-software/network-and-security/?price=price-free&sort=popularity) - Página já com o filtro de preço "Gratuito" para os cursos de cibersegurança.
 
-## 13. Outros
+## 14. Outros
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
