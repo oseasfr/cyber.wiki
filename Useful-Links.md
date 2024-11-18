@@ -53,6 +53,7 @@
 - [x] [Virus Total | Files](https://www.virustotal.com/gui/home/upload) -  Serviço de análise de ameaças em arquivos suspeitos.
 - [x] [Virus Total | Search](https://www.virustotal.com/gui/home/search) - Serviço de busca de IPS, Hashes, domínios, entre outros.
 - [x] [isitPhishing](https://isitphishing.org/) - Serviço de análise de URLs para verificação de Phishing.
+- [x] [WPScan](https://wpscan.com/) - Scaneamento de vulnerabilidades em sites WordPress.
 
 ## 7. Cyberthreats Live Attacks
 
