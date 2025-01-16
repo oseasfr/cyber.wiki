@@ -50,9 +50,8 @@
 > :beginner: Consultas para análise de ameaças diversas na internet.
 
 - [x] [Safe Norton](https://safeweb.norton.com) - Serviço da Norton de análise e classificação de ameaças em sites.
-- [x] [Virus Total | URL](https://www.virustotal.com/gui/home/url) - Serviço de análise de ameaças em URLs suspeitas.
-- [x] [Virus Total | Files](https://www.virustotal.com/gui/home/upload) -  Serviço de análise de ameaças em arquivos suspeitos.
-- [x] [Virus Total | Search](https://www.virustotal.com/gui/home/search) - Serviço de busca de IPS, Hashes, domínios, entre outros.
+- [x] [Virus Total | URL](https://www.virustotal.com) - Serviço de análise de ameaças em URLs, arquivos, domínios e hashs suspeitos.
+- [x] [MetaDefender Cloud | URL](https://metadefender.com/) - Serviço de análise de ameaças em URLs, arquivos, certificados, domínios e hashs suspeitos.
 - [x] [isitPhishing](https://isitphishing.org/) - Serviço de análise de URLs para verificação de Phishing.
 - [x] [WPScan](https://wpscan.com/) - Scaneamento de vulnerabilidades em sites WordPress.
 
