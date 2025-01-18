@@ -8,6 +8,7 @@
 - [x] [CISCO Talos](https://talosintelligence.com/reputation_center) - Centro de reputação de IPs e Domínios para detecção de ameaças em tempo real.
 - [x] [WHOIS Registro.br](https://registro.br/tecnologia/ferramentas/whois/) - Ferramenta de consulta sobre domínios com a terminação `.br`.
 - [x] [WHOIS.com](https://www.whois.com/whois) - Ferramenta de consulta de informações sobre a propriedade de domínios na internet.
+- [x] [Vulners](https://vulners.com/search) - Pesquisa de vulnerabilidades e informações sobre falhas e exploits.
 
 ## 2. Data Leak Search
 
