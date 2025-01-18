@@ -140,7 +140,13 @@
 
 - [x] [CIS Controls](https://www.cisecurity.org/controls) - Práticas de priorização para mitigação de riscos cibernéticos.
 
-## 15. Outros
+## 15. Conscientização
+
+> :beginner: Alguns links e recursos gratuitos para conscientização em segurança da informação e proteção de dados.
+
+- [x] [Materiais Gov.br](https://www.gov.br/gsi/pt-br/ssic/material-de-conscientizacao) - Materiais gratuitos para conscientização em segurança e proteção cibernética.
+
+## 16. Outros
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
