@@ -134,7 +134,13 @@
 - [x] [Linux Foundation](https://training.linuxfoundation.org/resources/?_sft_topic_area=cybersecurity&_sft_content_type=free-course) - Catálogo de certificações gratuitas da Linux Foundation.
 - [x] [Udemy](https://www.udemy.com/courses/it-and-software/network-and-security/?price=price-free&sort=popularity) - Página já com o filtro de preço "Gratuito" para os cursos de cibersegurança.
 
-## 14. Outros
+## 14. Frameworks
+
+> :beginner: Principais frameworks de cibersegurança que oferecem diretrizes abrangentes para proteção de sistemas e informações críticas.
+
+- [x] [CIS Controls](https://www.cisecurity.org/controls) - Práticas de priorização para mitigação de riscos cibernéticos.
+
+## 15. Outros
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
