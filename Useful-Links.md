@@ -140,6 +140,7 @@
 > :beginner: Principais frameworks de cibersegurança que oferecem diretrizes abrangentes para proteção de sistemas e informações críticas.
 
 - [x] [CIS Controls](https://www.cisecurity.org/controls) - Práticas de priorização para mitigação de riscos cibernéticos.
+- [x] [CIS Security Benchmarks](https://downloads.cisecurity.org/#/all) - Guias de configuração e melhores práticas de segurança para proteger sistemas, redes e aplicações.
 
 ## 15. Conscientização
 
