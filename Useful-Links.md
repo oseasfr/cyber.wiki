@@ -172,6 +172,10 @@
 
 ### 17.1 Windows
 
+> :beginner: Em construção ...
+
 ### 17.2 Linux
+
+> :beginner: Em construção ...
 
 <kbd>#cibersegurança</kbd>
