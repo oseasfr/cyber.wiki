@@ -142,13 +142,7 @@
 - [x] [CIS Controls](https://www.cisecurity.org/controls) - Práticas de priorização para mitigação de riscos cibernéticos.
 - [x] [CIS Security Benchmarks](https://downloads.cisecurity.org/#/all) - Guias de configuração e melhores práticas de segurança para proteger sistemas, redes e aplicações.
 
-## 15. Conscientização
-
-> :beginner: Alguns links e recursos gratuitos para conscientização em segurança da informação e proteção de dados.
-
-- [x] [Materiais Gov.br](https://www.gov.br/gsi/pt-br/ssic/material-de-conscientizacao) - Materiais gratuitos para conscientização em segurança e proteção cibernética.
-
-## 16. Outros
+## 15. Outros
 
 > :beginner: Outros sites para auxiliar no dia-a-dia do profissional de cybersecurity.
 
@@ -166,15 +160,15 @@
 - [x] [SANS - Security Policies Templates](https://www.sans.org/information-security-policy/) - Conjunto de modelos de implementações de segurança da informação.
 - [x] [CYBERSCAPE](https://www.guidepointsecurity.com/wp-content/uploads/2019/08/CYBERscape.pdf) - Lista de várias ferramentas de segurança da informação.
 
-## 17. Comandos úteis
+## 16. Comandos úteis
 
 > :beginner: Comandos para análise de comprometimento em Sistemas Operacionais Windows e Linux.
 
-### 17.1 Windows
+### 16.1 Windows
 
 > :beginner: Em construção ...
 
-### 17.2 Linux
+### 16.2 Linux
 
 > :beginner: Em construção ...
 
