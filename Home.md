@@ -8,6 +8,6 @@ Bem-Vindo!
 
 Aqui você encontrará várias documentações que considero além de interessantes, essenciais aos profissionais da área.
 
-📌 No índice à direita, você pode navegar facilmente por todas as seções da documentação.
+📌 No índice à direita, você pode navegar facilmente por todas as páginas já disponibilizadas.
 
 <kbd>#cibersegurança</kbd>
