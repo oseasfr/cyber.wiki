@@ -1,4 +1,4 @@
 # Menu Principal
 - [Página Inicial](Home)  
-- [Guia de Instalação](Guia-de-Instalacao)  
+- [Conscientização](https://github.com/oseasfr/cyber/tree/Principal/conscientizacao#readme)  
 - [FAQ](FAQ)  
