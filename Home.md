@@ -1,6 +1,6 @@
-## 🛡️ Seja Bem-Vindo!
+## Bem-Vindo
 
-> Esta é a página principal do meu Wiki de Segurança da Informação.
+> 🛡️ Esta é a página principal do meu Wiki de Segurança da Informação.
 
 ---
 
