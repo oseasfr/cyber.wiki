@@ -74,7 +74,6 @@
 - [x] [Daniel Donda](https://www.youtube.com/@DanielDonda) - Canal de tecnologia, administração de redes, carreiras e certificação, hacking e segurança.
 - [x] [Guia Anônima](https://www.youtube.com/@guianonima) - Canal que fala sobre Segurança da Informação e Hacking.
 - [x] [Gabriel Pato](https://www.youtube.com/@GabrielPato) - Canal de um Hacker ético e criador de conteúdo.
-- [x] [Bruno Fraga](https://www.youtube.com/@brunofragax) - Canal de um Hacker ético e criador de conteúdo.
 - [x] [Carlos Vieira Crowsec](https://www.youtube.com/@CarlosVieiraCrowSec) - Canal de uma Edtech em cybersecurity.
 
 ## 9. Instagram Channels
