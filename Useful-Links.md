@@ -10,7 +10,7 @@
 - [x] [WHOIS Registro.br](https://registro.br/tecnologia/ferramentas/whois/) - Ferramenta de consulta sobre domínios com a terminação `.br`.
 - [x] [WHOIS.com](https://www.whois.com/whois) - Ferramenta de consulta de informações sobre a propriedade de domínios na internet.
 - [x] [Vulners](https://vulners.com/search) - Pesquisa de vulnerabilidades e informações sobre falhas e exploits.
-- [x] [Caipora Pro](https://caipora.pro/) - Repositório de ferramentas para Inteligência de Fontes Abertas (OSINT) e Investigação Digital com enfoque no Brasil.
+- [x] [Caipora Pro](https://caipora.pro/) - Repositório de ferramentas OSINT e investigação digital focado no Brasil.
 
 ## 2. Data Leak Search
 
