@@ -24,7 +24,7 @@
 - [x] [Have I Been Sold](https://haveibeensold.app) - Verificação de venda de dados para contas de e-mail.
 - [x] [Secureito](https://www.secureito.com) - Verificação de vazamento de dados de contas de e-mail.
 - [x] [Scatteredsecrets](https://scatteredsecrets.com/) - Serviço de notificação de violação de senhas.
-- [x] [Check Spam]https://check.spamhaus.org/ - Checagem da reputação de e-mail.
+- [x] [Check Spam](https://check.spamhaus.org/) - Checagem da reputação de e-mail.
 
 ## 3. Security Hardening
 
