@@ -32,6 +32,7 @@
 
 - [x] [Passwords Generator](https://passwordsgenerator.net/pt/) - Ferramenta de criação de senhas complexas e com dicas de memorização bem interessantes.
 - [x] [Senha Segura Remontti](https://senhasegura.remontti.com.br/) - Ferramenta web de avaliação de senhas seguras.
+- [x] [digital-defense.io](https://digital-defense.io/) - Lista de verificação de segurança pessoal.
 
 ## 4. Search Engine for the IOTs
 
