@@ -30,8 +30,7 @@
 
 > :beginner: Implementações de melhorias de segurança para a prevenção de ataques.
 
-- [x] [Passwords Generator](https://passwordsgenerator.net/pt/) - Ferramenta de criação de senhas complexas e com dicas de memorização bem interessantes.
-- [x] [Senha Segura Remontti](https://senhasegura.remontti.com.br/) - Ferramenta web de avaliação de senhas seguras.
+- [x] [Meu Gerador de Senhas](https://oseasfr.github.io/gerador-de-senhas)
 - [x] [digital-defense.io](https://digital-defense.io/) - Lista de verificação de segurança pessoal.
 
 ## 4. Search Engine for the IOTs
