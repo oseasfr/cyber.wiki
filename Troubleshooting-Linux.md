@@ -1,6 +1,6 @@
 ## Guia para análise de Malware em sistemas GNU/Linux
 
-Para cada fase da análise alguns comandos que poderão facilitar <code>ou não</code> o troubleshooting
+Para cada fase da análise alguns comandos que poderão facilitar <code>ou não</code> os troubleshootings!
 
 ### Análise dos processos em execução
 
@@ -13,16 +13,16 @@ ps -ef --forest
 ps aux | grep [nome-do-processo]
 ```
 
-### System Logs
+### Logs de sistema e falhas de autenticação
+
 ```bash
 journalctl -u sshd | grep "Failed password"
 grep -E "failed|error|denied" /var/log/auth.log
 grep -E "failed|error|denied" /var/log/syslog
 ```
 
-## File System Investigation
+### Procura dos arquivos suspeitos
 
-### Find Suspicious Files
 ```bash
 find / -type f -perm 777 2>/dev/null
 find / -type f -mtime -1 2>/dev/null
@@ -30,16 +30,15 @@ find / -perm -4000 -o -perm -2000 2>/dev/null
 ls -la /tmp /var/tmp /dev/shm
 ```
 
-### File Integrity
+### Análise de possível hash malicioso do arquivo
+
 ```bash
 sha256sum [filename]
 md5sum [filename]
-ldd $(which [suspicious_binary])
 ```
 
-## User Account Audit
+### Checagem de usuários
 
-### Check Users
 ```bash
 cat /etc/passwd
 last | head -20
@@ -47,15 +46,8 @@ sudo lastb | head -10
 ausearch -m USER_LOGIN
 ```
 
-### Disable Accounts
-```bash
-sudo usermod -L [username]
-sudo userdel -r [username]
-```
+### Análise de conexões de rede ativas
 
-## Network Analysis
-
-### Active Connections
 ```bash
 netstat -tunp | grep ESTAB
 ss -tunap
@@ -63,7 +55,8 @@ ss -tulpn
 route -n
 ```
 
-### Traffic Monitoring
+### Análise de tráfego
+
 ```bash
 sudo tcpdump -i eth0 port 22 -n
 sudo nethogs
