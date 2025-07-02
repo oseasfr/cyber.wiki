@@ -102,16 +102,14 @@ history | tail -50
 cat ~/.bash_history
 ```
 
-### Remediação ('matar' os processos)
+### Remediações
+
+> 'Matar' os processos, apagar os arquivos e chaves SSH desconhecidas
 
 ```bash
 kill -9 [id-processo]
 pkill [nome-do-processo]
 killall [nome-do-processo]
-```
-
-### Remoção dos arquivos maliciosos
-```bash
 rm -rf [/caminho/do/arquivo/malicioso]
 rm -rf [/home/nome-do-usuario]
 ```
