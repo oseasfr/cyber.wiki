@@ -33,9 +33,12 @@ ls -la /tmp /var/tmp /dev/shm
 ### Análise de possível hash malicioso do arquivo
 
 ```bash
-sha256sum [filename]
-md5sum [filename]
+sha256sum [nome-do-arquivo]
+md5sum [nome-do-arquivo]
 ```
+> Consulte o hash no site abaixo:
+
+- **VirusTotal**: https://www.virustotal.com
 
 ### Checagem de usuários
 
@@ -43,7 +46,7 @@ md5sum [filename]
 cat /etc/passwd
 last | head -20
 sudo lastb | head -10
-ausearch -m USER_LOGIN
+ausearch -m [nome-do-usuario]
 ```
 
 ### Análise de conexões de rede ativas
@@ -55,56 +58,28 @@ ss -tulpn
 route -n
 ```
 
+### Análise da reputação dos IPs identificados
+
+- **AbuseIPDB**: https://www.abuseipdb.com/
+- **VirusTotal**: https://www.virustotal.com/
+
 ### Análise de tráfego
 
 ```bash
-sudo tcpdump -i eth0 port 22 -n
+sudo tcpdump -i [nome-da-interface] port 22 -n
 sudo nethogs
 ```
 
-## System Monitoring
-
-### Memory and Performance
+### Análise do Crontab
 ```bash
-cat /proc/meminfo
-sudo iotop -o
-top -b -n1 | head -20
-```
-
-### Kernel Modules
-```bash
-lsmod
-```
-
-## Scheduled Tasks
-
-### Cron Analysis
-```bash
-crontab -l
+crontab -e
 sudo crontab -l
 ls -la /etc/cron*
 grep cron /var/log/syslog
 ```
 
-## Evidence Collection
+## Análise de persistência de serviços
 
-### System Information
-```bash
-uname -a
-uptime
-df -h
-```
-
-### Backup Critical Logs
-```bash
-mkdir /tmp/forensics_$(date +%Y%m%d_%H%M%S)
-cp /var/log/auth.log /tmp/forensics_*/
-cp /var/log/syslog /tmp/forensics_*/
-```
-
-## Persistence Analysis
-
-### Services and Startup
 ```bash
 systemctl list-unit-files --state=enabled
 systemctl list-units --type=service --state=running
@@ -113,99 +88,54 @@ ls -la /etc/systemd/system/
 ls -la ~/.bashrc ~/.profile /etc/profile
 ```
 
-### Command History
+### Histórico de comandos executados
 ```bash
 history | tail -50
 cat ~/.bash_history
 ```
 
-## Rootkit Detection
+## Remediação ('matar' os processos)
 
-### Install and Run Tools
 ```bash
-sudo apt install rkhunter chkrootkit
-sudo rkhunter --check --sk
-sudo chkrootkit
+kill -9 [id-processo]
+pkill [nome-do-processo]
+killall [nome-do-processo]
 ```
 
-## Remediation
-
-### Kill Processes
+### Remoção dos arquivos maliciosos
 ```bash
-kill -9 [PID]
-pkill [process_name]
+rm -rf [/caminho/do/arquivo/malicioso]
+rm -rf [/home/nome-do-usuario]
 ```
 
-### Remove Files
-```bash
-rm -rf /path/to/malicious/file
-rm -rf /home/username
-```
+## Hardening da autenticação via SSH
 
-## Audit Configuration
+> Edite o arquivo `/etc/ssh/sshd_config`
 
-### File Monitoring
-```bash
-sudo auditctl -w /etc/passwd -p wa
-ausearch -f /etc/passwd
-ausearch -ts recent | aureport -x --summary
-```
-
-## SSH Hardening
-
-### Edit `/etc/ssh/sshd_config`
 ```bash
 PermitRootLogin no
-Port 22000
+Port [porta-alta-aleatoria]
 PermitEmptyPasswords no
 MaxAuthTries 3
 LoginGraceTime 60
 ```
 
-### Apply Changes
+> Após salvar
+
 ```bash
 sudo systemctl restart sshd
 sudo sshd -t
 ```
 
-## System Updates
+## Atualize seu Sistema Operacional
 
-### Package Management
 ```bash
 sudo apt update && sudo apt upgrade
 sudo apt install unattended-upgrades
 sudo dpkg-reconfigure unattended-upgrades
 ```
 
-## Quick Security Check Script
+## Dicas de hardening adicionais
 
-```bash
-#!/bin/bash
-# quick_check.sh
-
-echo "=== TOP CPU PROCESSES ==="
-ps aux --sort=-%cpu | head -10
-
-echo "=== NETWORK CONNECTIONS ==="
-ss -tunap | grep ESTAB
-
-echo "=== RECENT LOGINS ==="
-last | head -5
-
-echo "=== RECENT FILES IN /tmp ==="
-find /tmp -type f -mtime -1 2>/dev/null
-
-echo "=== WORLD WRITABLE FILES ==="
-find /tmp /var/tmp -type f -perm 777 2>/dev/null | head -10
-```
-
-## Analysis Resources
-
-- **VirusTotal**: https://www.virustotal.com/
-- **AbuseIPDB**: https://www.abuseipdb.com/
-
-## Critical Notes
-
-- **Root compromise**: Consider full system rebuild
-- **Document everything**: Keep detailed investigation logs
-- **Change all passwords**: Implement strong password policy
+- Se houver comprometimento e os atacantes tiverem escalado privilégios de root, considere recriar o(s) seu(s) ambiente(s).
+- Crie senhas aleatórias e de alta complexidade [aqui](https://oseasfr.github.io/gerador-de-senhas)
