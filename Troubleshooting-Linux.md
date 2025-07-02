@@ -62,8 +62,10 @@ ss -tulpn
 
 ### Analise chaves SSH persistentes
 
+```bash
 cat ~/.ssh/authorized_keys
 find /home /root -type f -name authorized_keys -exec sh -c 'echo ">>> {}"; cat "{}"; echo' \; 2>/dev/null
+```
 
 ### Análise da reputação dos IPs identificados
 
