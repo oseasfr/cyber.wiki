@@ -44,6 +44,7 @@ md5sum [nome-do-arquivo]
 
 ```bash
 cat /etc/passwd
+last
 last | head -20
 sudo lastb | head -10
 ausearch -m [nome-do-usuario]
@@ -53,10 +54,16 @@ ausearch -m [nome-do-usuario]
 
 ```bash
 netstat -tunp | grep ESTAB
+netstat -ant | grep ESTABLISHED | grep ':22'
+ss -tnap state established '( dport = :22 or sport = :22 )'
 ss -tunap
 ss -tulpn
-route -n
 ```
+
+### Analise chaves SSH persistentes
+
+cat ~/.ssh/authorized_keys
+find /home /root -type f -name authorized_keys -exec sh -c 'echo ">>> {}"; cat "{}"; echo' \; 2>/dev/null
 
 ### Análise da reputação dos IPs identificados
 
