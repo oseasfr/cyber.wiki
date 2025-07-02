@@ -137,4 +137,4 @@ sudo dpkg-reconfigure unattended-upgrades
 ### Dicas de hardening adicionais
 
 - Se houver comprometimento e os atacantes tiverem escalado privilégios de root, considere recriar o(s) seu(s) ambiente(s).
-- Crie senhas aleatórias e de alta complexidade [aqui](https://oseasfr.github.io/gerador-de-senhas)
+- Gere suas senhas aleatórias e de alta complexidade [aqui](https://oseasfr.github.io/gerador-de-senhas)
