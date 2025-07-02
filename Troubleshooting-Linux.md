@@ -61,7 +61,6 @@ route -n
 ### Análise da reputação dos IPs identificados
 
 - **AbuseIPDB**: https://www.abuseipdb.com/
-- **VirusTotal**: https://www.virustotal.com/
 
 ### Análise de tráfego
 
@@ -78,7 +77,7 @@ ls -la /etc/cron*
 grep cron /var/log/syslog
 ```
 
-## Análise de persistência de serviços
+### Análise de persistência de serviços
 
 ```bash
 systemctl list-unit-files --state=enabled
@@ -94,7 +93,7 @@ history | tail -50
 cat ~/.bash_history
 ```
 
-## Remediação ('matar' os processos)
+### Remediação ('matar' os processos)
 
 ```bash
 kill -9 [id-processo]
@@ -108,7 +107,7 @@ rm -rf [/caminho/do/arquivo/malicioso]
 rm -rf [/home/nome-do-usuario]
 ```
 
-## Hardening da autenticação via SSH
+### Hardening da autenticação via SSH
 
 > Edite o arquivo `/etc/ssh/sshd_config`
 
@@ -127,7 +126,7 @@ sudo systemctl restart sshd
 sudo sshd -t
 ```
 
-## Atualize seu Sistema Operacional
+### Atualize seu Sistema Operacional
 
 ```bash
 sudo apt update && sudo apt upgrade
@@ -135,7 +134,7 @@ sudo apt install unattended-upgrades
 sudo dpkg-reconfigure unattended-upgrades
 ```
 
-## Dicas de hardening adicionais
+### Dicas de hardening adicionais
 
 - Se houver comprometimento e os atacantes tiverem escalado privilégios de root, considere recriar o(s) seu(s) ambiente(s).
 - Crie senhas aleatórias e de alta complexidade [aqui](https://oseasfr.github.io/gerador-de-senhas)
