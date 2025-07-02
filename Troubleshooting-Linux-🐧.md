@@ -1,4 +1,4 @@
-## Guia para análise de Malware em sistemas GNU/Linux
+## Guia para análise de Malware em sistemas GNU/Linux 🐧
 
 Para cada fase da análise alguns comandos que poderão facilitar <code>ou não</code> os troubleshootings!
 
