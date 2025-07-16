@@ -3,5 +3,5 @@
 - [Conscientização](https://github.com/oseasfr/cyber/tree/Principal/conscientizacao#readme) 
 - [Cursos](https://github.com/oseasfr/cyber/blob/Principal/cursos/readme.md)
 - [Links Úteis](Useful-Links)
-- [Sobre mim](https://github.com/oseasfr/cyber/blob/Principal/readme.md)
+- [Sobre mim](https://github.com/oseasfr/cyber/blob/Principal/README.md)
 - [Troubleshooting Linux](https://github.com/oseasfr/cyber/wiki/Troubleshooting-Linux)
