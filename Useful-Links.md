@@ -161,18 +161,6 @@
 - [x] [SANS - Security Policies Templates](https://www.sans.org/information-security-policy/) - Conjunto de modelos de implementações de segurança da informação.
 - [x] [CYBERSCAPE](https://www.guidepointsecurity.com/wp-content/uploads/2019/08/CYBERscape.pdf) - Lista de várias ferramentas de segurança da informação.
 
-## 16. Comandos úteis
-
-> :beginner: Comandos para análise de comprometimento em Sistemas Operacionais Windows e Linux.
-
-### 16.1 Windows
-
-> :beginner: Em construção ...
-
-### 16.2 Linux
-
-> :beginner: Em construção ...
-
 <kbd>#cibersegurança</kbd>
 
 ##### [![](https://img.shields.io/badge/Voltar-Topo-blue?style=plastic&logo=Acclaim)](#1-search-internet-services)
