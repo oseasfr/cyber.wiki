@@ -1,0 +1,2 @@
+- lusrmgr.msc - Gerencia usuários e grupos locais do computador
+- ncpa.cpl - Conexões de Rede
