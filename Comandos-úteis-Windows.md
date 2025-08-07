@@ -1,0 +1,2 @@
+- lusrmgr.msc
+- ncpa.cpl
