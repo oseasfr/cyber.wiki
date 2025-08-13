@@ -53,12 +53,12 @@ ausearch -m [nome-do-usuario]
 ### Análise de conexões de rede ativas
 
 ```bash
-netstat -tunp | grep ESTAB
-netstat -ant | grep ESTABLISHED | grep ':22'
 ss -tnap state established '( dport = :22 or sport = :22 )'
 ss -tunap
 ss -tulpn
 ```
+
+> ss = socket statistics
 
 ### Analise chaves SSH persistentes
 
